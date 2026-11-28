@@ -18,7 +18,6 @@ private:
 
 public:
     Libro(long int, string, string, float);
-    virtual ~Libro();
     long int getId();
     string getTitulo();
     string getEditorial();

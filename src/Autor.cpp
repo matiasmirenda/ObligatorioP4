@@ -24,10 +24,6 @@ string Autor::getApellido()
     return (apellido);
 }
 
-Autor::~Autor()
-{
-}
-
 void Autor::imprimir()
 {
     cout << cedula << " | " << nombre << " | " << apellido << '\n';
