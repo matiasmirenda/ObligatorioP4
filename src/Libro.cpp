@@ -12,7 +12,6 @@ Libro::Libro(long int cod, string tit, string ed, float precio)
     unidadesVendidas = 0;
 }
 
-Libro::~Libro() {}
 long int Libro::getId() { return (isbn); }
 string Libro::getTitulo() { return (titulo); }
 string Libro::getEditorial() { return (editorial); }

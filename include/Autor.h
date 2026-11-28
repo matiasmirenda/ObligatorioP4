@@ -16,7 +16,6 @@ private:
 public:
     void imprimir();
     Autor(long int, string, string);
-    ~Autor();
 
     long int getId();
     string getNombre();
